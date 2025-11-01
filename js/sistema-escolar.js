@@ -175,8 +175,7 @@ async function mostrarNotas() {
     });
 
     // 4️⃣ Ordenar por nombre de alumno
-    notasConRelaciones.sort((a, b) =>
-      a.alumnoNombre.localeCompare(b.alumnoNombre)
+    notasConRelaciones.sort((a, b) => a.alumnoNombre.localeCompare(b.alumnoNombre)
     );
 
     // 5️⃣ Crear tabla HTML con todos los datos relacionados
